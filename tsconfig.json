@@ -14,7 +14,7 @@
     "forceConsistentCasingInFileNames": true,
     "noFallthroughCasesInSwitch": true,
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
@@ -25,6 +25,7 @@
     "strictNullChecks": true
   },
   "include": [
-    "src"
+    "src",
+    "vite-env.d.ts"
   ]
 }

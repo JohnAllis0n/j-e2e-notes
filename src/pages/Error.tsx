@@ -17,13 +17,13 @@ const Error = () => {
           backgroundColor: backgroundColour,
         }}
       >
-        <Typography textAlign='center' variant='h4' sx={{ color: textColour }}>
+        <Typography variant='h4' sx={{ color: textColour, textAlign: 'center' }}>
           404 Not Found!
         </Typography>
         <Tooltip title='Return'>
           <IconButton className='error-return' onClick={() => navigate('/')}>
             <ArrowBackIosNewTwoToneIcon sx={{ color: primary }} />{' '}
-            <Typography textAlign='center' variant='body1' sx={{ color: textColour }}>
+            <Typography variant='body1' sx={{ color: textColour, textAlign: 'center' }}>
               Go Back
             </Typography>
           </IconButton>

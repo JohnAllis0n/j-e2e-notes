@@ -36,7 +36,7 @@ const AddLabelModal = ({ props }: { props: AddLabelModalProps }) => {
           p: 4,
         }}
       >
-        <Typography textAlign='center' variant='h6' sx={{ color: textColour }}>
+        <Typography variant='h6' sx={{ color: textColour, textAlign: 'center' }}>
           {`${props.user.name}'s Labels`}
         </Typography>
         <List>

@@ -281,9 +281,9 @@ const UserProfile = ({ props }: { props: ProfileProps }) => {
                     ? props.user.options?.notificationsDuration
                     : 0) / 1000
                 } // from ms
-                InputProps={{
-                  inputProps: { min: 1, max: Number.MAX_SAFE_INTEGER / 1000 },
-                  endAdornment: <InputAdornment position='end'>seconds</InputAdornment>,
+                slotProps={{
+                  htmlInput: { min: 1, max: Number.MAX_SAFE_INTEGER / 1000 },
+                  input: { endAdornment: <InputAdornment position='end'>seconds</InputAdornment> },
                 }}
                 sx={{ input: { color: invertedTextColour } }}
                 onChange={(event) =>
@@ -304,9 +304,9 @@ const UserProfile = ({ props }: { props: ProfileProps }) => {
                 value={
                   props.user.options?.archiveDuration ? props.user.options?.archiveDuration : 0
                 } // from ms
-                InputProps={{
-                  inputProps: { min: 1, max: Number.MAX_SAFE_INTEGER },
-                  endAdornment: <InputAdornment position='end'>days</InputAdornment>,
+                slotProps={{
+                  htmlInput: { min: 1, max: Number.MAX_SAFE_INTEGER },
+                  input: { endAdornment: <InputAdornment position='end'>days</InputAdornment> },
                 }}
                 sx={{ input: { color: invertedTextColour } }}
                 onChange={(event) => setNumber(+event.target.value, SetNumberEnum.ArchiveDuration)}

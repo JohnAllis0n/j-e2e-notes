@@ -49,7 +49,7 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
             p: 4,
           }}
         >
-          <Typography textAlign='center' variant='h6' sx={{ color: textColour }}>
+          <Typography variant='h6' sx={{ color: textColour, textAlign: 'center' }}>
             Note Colours
           </Typography>
           <Box
@@ -111,7 +111,7 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
               <Box>
                 <Divider sx={{ marginBottom: '12px', marginTop: '12px' }}></Divider>
                 <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Typography variant='body1' width='50%' sx={{ color: textColour }}>
+                  <Typography variant='body1' sx={{ color: textColour, width: '50%' }}>
                     Primary Colour
                   </Typography>
                   <Box>
@@ -124,8 +124,8 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
                     <TextField
                       id='custom-primary-colour'
                       variant='standard'
-                      InputProps={{
-                        startAdornment: <InputAdornment position='start'>#</InputAdornment>,
+                      slotProps={{
+                        input: { startAdornment: <InputAdornment position='start'>#</InputAdornment> },
                       }}
                       value={customPrimaryColour.substring(1).toUpperCase()}
                       onChange={(e) => setCustomPrimaryColour('#' + e.target.value.toUpperCase())}
@@ -134,7 +134,7 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
                 </Box>
                 <Divider sx={{ marginBottom: '12px', marginTop: '12px' }}></Divider>
                 <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Typography variant='body1' width='50%' sx={{ color: textColour }}>
+                  <Typography variant='body1' sx={{ color: textColour, width: '50%' }}>
                     Secondary Colour
                   </Typography>
                   <Box>
@@ -147,8 +147,8 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
                     <TextField
                       id='custom-secondary-colour'
                       variant='standard'
-                      InputProps={{
-                        startAdornment: <InputAdornment position='start'>#</InputAdornment>,
+                      slotProps={{
+                        input: { startAdornment: <InputAdornment position='start'>#</InputAdornment> },
                       }}
                       value={customSecondaryColour.substring(1).toUpperCase()}
                       onChange={(e) => setCustomSecondaryColour('#' + e.target.value.toUpperCase())}
@@ -157,7 +157,7 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
                 </Box>
                 <Divider sx={{ marginBottom: '12px', marginTop: '12px' }}></Divider>
                 <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                  <Typography variant='body1' width='50%' sx={{ color: textColour }}>
+                  <Typography variant='body1' sx={{ color: textColour, width: '50%' }}>
                     Accent Colour
                   </Typography>
                   <Box>
@@ -170,8 +170,8 @@ const ColourPalletModal = ({ props }: { props: ColourPalletProps }) => {
                     <TextField
                       id='custom-accent-colour'
                       variant='standard'
-                      InputProps={{
-                        startAdornment: <InputAdornment position='start'>#</InputAdornment>,
+                      slotProps={{
+                        input: { startAdornment: <InputAdornment position='start'>#</InputAdornment> },
                       }}
                       value={customAccentColour.substring(1).toUpperCase()}
                       onChange={(e) => setCustomAccentColour('#' + e.target.value.toUpperCase())}

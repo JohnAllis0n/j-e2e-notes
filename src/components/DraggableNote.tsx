@@ -175,8 +175,7 @@ const DraggableNote = ({ props }: { props: DraggableNotesProps }) => {
           <Stack
             direction='row'
             spacing={0.5}
-            justifyContent='space-evenly'
-            sx={{ flexWrap: 'wrap', alignItems: 'center' }}
+            sx={{ flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-evenly' }}
           >
             {props.note.labels.map((label) => (
               <Chip
