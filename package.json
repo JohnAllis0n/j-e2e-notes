@@ -16,7 +16,7 @@
     "react": "19.3.1",
     "react-colorful": "^5.9.0",
     "react-dom": "^19.3.1",
-    "react-rnd": "^10.5.3",
+    "react-rnd": "^10.5.6",
     "react-router-dom": "^7.18.7",
     "typescript": "^7.0.2",
     "usehooks-ts": "^3.1.1",
